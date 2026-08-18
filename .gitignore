@@ -1,0 +1,66 @@
+# SignBridge AI
+node_modules/
+dist/
+build/
+.next/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+*.egg
+.eggs/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Models (large binary files)
+models/*.keras
+models/*.h5
+models/*.pt
+models/*.onnx
+models/*.tflite
+!models/README.md
+!models/labels.json
+!models/.gitkeep
+
+# Datasets
+data/raw/
+data/processed/
+data/sequences/
+*.npy
+*.npz
+
+# Logs
+*.log
+logs/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Testing
+.pytest_cache/
+.tox/
+
+# Docker
+docker-compose.override.yml

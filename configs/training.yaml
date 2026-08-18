@@ -1,0 +1,63 @@
+# ============================================================
+# SignBridge AI — Automated Training Pipeline Configuration
+# ============================================================
+
+language: ISL  # Indian Sign Language
+
+# Data & Directories
+raw_data_dir: data/raw
+processed_data_dir: data/processed
+metadata_dir: data/metadata
+models_dir: models
+reports_dir: reports
+logs_dir: logs
+
+# Dataset Rules
+min_videos_per_class: 5
+supported_extensions:
+  - .mp4
+  - .avi
+  - .mov
+  - .mkv
+  - .webm
+
+# MediaPipe Extraction
+enable_pose: true
+enable_face: false
+max_missing_frame_ratio: 0.30
+
+# Feature Representation
+# Left hand (21x3=63) + Right hand (21x3=63) + Pose (33x3=99) = 225 features
+num_hand_landmarks: 21
+num_pose_landmarks: 33
+total_features: 225
+
+# Sequence Creation
+sequence_length: 30
+sequence_stride: 15
+target_fps: 30
+
+# Dataset Split (Video-level)
+train_split: 0.70
+val_split: 0.15
+test_split: 0.15
+
+# Augmentation
+enable_augmentation: true
+augmentation_probability: 0.30
+augmentation_factor: 2
+
+# Model Architecture
+model_type: bilstm  # bilstm | gru
+lstm_units: 128
+lstm_units_2: 64
+dense_units: 128
+dropout_rate: 0.30
+
+# Hyperparameters & Callbacks
+batch_size: 32
+epochs: 100
+learning_rate: 0.001
+early_stopping_patience: 12
+reduce_lr_patience: 5
+confidence_threshold: 0.75

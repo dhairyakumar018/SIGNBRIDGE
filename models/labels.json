@@ -1,0 +1,22 @@
+{
+  "signs": [
+    "HELLO",
+    "THANK_YOU",
+    "YES"
+  ],
+  "special_commands": [
+    "SPACE",
+    "DELETE",
+    "CLEAR",
+    "PERIOD",
+    "QUESTION",
+    "CONFIRM"
+  ],
+  "label_map": {
+    "0": "HELLO",
+    "1": "THANK_YOU",
+    "2": "YES"
+  },
+  "num_classes": 3,
+  "version": "v1-auto"
+}

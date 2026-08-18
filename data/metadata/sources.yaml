@@ -1,0 +1,5 @@
+datasets:
+- citation: SignBridge AI Open Source
+  language: ISL
+  license: MIT
+  name: SignBridge Dataset

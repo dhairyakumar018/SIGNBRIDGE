@@ -1,0 +1,10 @@
+{
+  "sequence_length": 30,
+  "sequence_stride": 15,
+  "total_features": 225,
+  "num_hand_landmarks": 21,
+  "num_pose_landmarks": 33,
+  "enable_pose": true,
+  "enable_face": false,
+  "normalizer": "reference_point_torso_scale"
+}
